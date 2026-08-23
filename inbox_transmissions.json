@@ -1,0 +1,42 @@
+[
+  {
+    "id": "PAYLOAD-1787515138370",
+    "timestamp": "2026-08-23T19:58:58.372Z",
+    "recipient": "jayeshallampati@gmail.com",
+    "senderIdentity": "Unknown Sender",
+    "senderCommLink": "N/A",
+    "payloadHeader": "No Subject",
+    "transmissionBody": "{\" senderIdentity\\:\\Tony Stark\\,\\senderCommLink\\:\\tony@starkindustries.com\\,\\payloadHeader\\:\\Suit Upgrade\\,\\transmissionBody\\:\\Hello JARVIS\\}",
+    "status": "TRANSMITTED_VIA_CLI"
+  },
+  {
+    "id": "PAYLOAD-1787516049011",
+    "timestamp": "2026-08-23T20:14:09.012Z",
+    "recipient": "jayeshallampati@gmail.com",
+    "senderIdentity": "Unknown Sender",
+    "senderCommLink": "N/A",
+    "payloadHeader": "No Subject",
+    "transmissionBody": "{\" senderIdentity\\:\\Tony Stark\\,\\senderCommLink\\:\\tony@starkindustries.com\\,\\payloadHeader\\:\\EmailJS Handshake Test\\,\\transmissionBody\\:\\Testing EmailJS integration service_7g2ft8n\\}",
+    "status": "TRANSMITTED_VIA_CLI"
+  },
+  {
+    "id": "PAYLOAD-1787516534163",
+    "timestamp": "2026-08-23T20:22:14.163Z",
+    "recipient": "jayeshallampati@gmail.com",
+    "senderIdentity": "PRAVEEN",
+    "senderCommLink": "22g21a3105@audisankara.ac.in",
+    "payloadHeader": "hi",
+    "transmissionBody": "hello",
+    "status": "TRANSMITTED_VIA_CLI"
+  },
+  {
+    "id": "PAYLOAD-1787516714998",
+    "timestamp": "2026-08-23T20:25:14.998Z",
+    "recipient": "jayeshallampati@gmail.com",
+    "senderIdentity": "PRAVEEN",
+    "senderCommLink": "22g21a3105@audisankara.ac.in",
+    "payloadHeader": "hi",
+    "transmissionBody": "hello super ra nuvu",
+    "status": "TRANSMITTED_VIA_CLI"
+  }
+]
